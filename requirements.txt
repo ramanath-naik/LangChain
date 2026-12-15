@@ -4,3 +4,6 @@ langchain-groq
 python-dotenv
 streamlit
 langchain-ollama
+langserve[all]
+fastapi
+uvicorn
